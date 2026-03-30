@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{1eab04d1-ac09-4edb-97e7-93b7f20e18bc}">
+		<property name="assetPath">
+			<value>sfx_spt_bird_01.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.67100000000000004</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{e69c88b9-c86e-45c4-aa50-d091de00970f}</destination>
+		</relationship>
+	</object>
+</objects>

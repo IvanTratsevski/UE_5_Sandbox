@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Mixer" id="{68a31346-2988-4193-88dd-1d3fc9b37fee}">
+		<relationship name="masterBus">
+			<destination>{b2dd87a1-c6e5-4dbc-bd48-da0286d1fd3f}</destination>
+		</relationship>
+		<relationship name="snapshotList">
+			<destination>{144ad6e9-fdcd-4e04-9485-e808b9f6b875}</destination>
+		</relationship>
+	</object>
+</objects>
