@@ -1,8 +1,23 @@
+# VS/C++ Мусор
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# UE5 Папки компиляции
 Binaries/
 Build/
 DerivedDataCache/
 Intermediate/
 Saved/
-*.sln
-*.suo
-.vs/
+
+# Плагины
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# FMOD Studio Metadata/Cache
+.fmod/
+Metadata/Asset/
